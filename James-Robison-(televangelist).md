@@ -1,0 +1,1 @@
+James Robison (born October 9, 1943) is an American televangelist and the founder and President of the Christian relief organization Life Outreach International.[1]
