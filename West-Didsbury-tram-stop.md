@@ -1,0 +1,1 @@
+West Didsbury is a tram stop on the South Manchester Line (SML) of Greater Manchester's light-rail Metrolink system. It opened to passengers on 23 May 2013,[1][2] in West Didsbury, South Manchester, England.[3][4]
