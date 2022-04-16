@@ -1,0 +1,1 @@
+The Hizey Covered Bridge, in Fairfield County, Ohio, is a Burr Truss covered bridge which was built in 1891 by James W. Buchanan. It was listed on the National Register of Historic Places in 1976 when it was still located at its original location.
