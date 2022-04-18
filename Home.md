@@ -4,32 +4,33 @@ Welcome to the wikitest wiki!
 
 [[Monkstown County Cork|Monkstown County Cork]]
 
-[James Robison (televangelist).md](wiki/James-Robison-(televangelist).md)
+[[James Robison (televangelist)|James Robison (televangelist)]]
 
-[Universal Abit.md](./wiki/Universal-Abit.md)
+[[Universal Abit|Universal Abit]]
 
-[West Didsbury tram stop.md](wiki/West-Didsbury-tram-stop)
+[[West Didsbury tram stop|West Didsbury tram stop]]
 
-[Hizey Covered Bridge.md](./wiki/Hizey-Covered-Bridge)
+[[Hizey Covered Bridge|Hizey Covered Bridge]]
 
-[Hoko River Archeological Site.md](Hoko-River-Archeological-Site.md)
+[[Hoko River Archeological Site|Hoko River Archeological Site]]
 
 ## Tag One
 
-[Aardwolf.md](Aardwolf.md)
+[[Aardwolf|Aardwolf]]
 
-[13th Infantry Division Re.md](13th-Infantry-Division-Re.md)
+[[13th Infantry Division Re|13th Infantry Division Re]]
 
 ## Tag Three
 
-[David Carritt.md](David-Carritt.md)
+[[David Carritt|David Carritt]]
 
 ### Subtag Four
 
-[Bayesian inference in motor learning.md](Bayesian-inference-in-motor-learning.md)
+[[Bayesian inference in motor learning|Bayesian inference in motor learning]]
 
 ## Tag Two
 
-[David Carritt.md](David-Carritt.md)
+[[David Carritt|David Carritt]]
 
-[28th Goya Awards.md](28th-Goya-Awards.md)
+[[28th Goya Awards|28th Goya Awards]]
+
