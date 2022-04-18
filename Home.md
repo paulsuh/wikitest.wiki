@@ -4,6 +4,8 @@ Welcome to the wikitest wiki!
 
 # Table of Contents
 
+[Test Page With an & Sign](wiki/Test-Page-With-an-&-Sign.md)
+
 [[Monkstown County Cork|Monkstown County Cork]]
 
 [[James Robison (televangelist)|James Robison (televangelist)]]
