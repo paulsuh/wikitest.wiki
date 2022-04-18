@@ -8,9 +8,9 @@ Welcome to the wikitest wiki!
 
 [Universal Abit.md](./wiki/Universal-Abit.md)
 
-[West Didsbury tram stop.md](West-Didsbury-tram-stop.md)
+[West Didsbury tram stop.md](wiki/West-Didsbury-tram-stop)
 
-[Hizey Covered Bridge.md](Hizey-Covered-Bridge.md)
+[Hizey Covered Bridge.md](./wiki/Hizey-Covered-Bridge)
 
 [Hoko River Archeological Site.md](Hoko-River-Archeological-Site.md)
 
