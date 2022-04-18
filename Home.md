@@ -1,5 +1,7 @@
 Welcome to the wikitest wiki!
 
+<!--startTOC-->
+
 # Table of Contents
 
 [[Monkstown County Cork|Monkstown County Cork]]
@@ -34,3 +36,4 @@ Welcome to the wikitest wiki!
 
 [[28th Goya Awards|28th Goya Awards]]
 
+<!--endTOC-->
