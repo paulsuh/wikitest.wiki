@@ -4,9 +4,9 @@ Welcome to the wikitest wiki!
 
 [[Monkstown County Cork|Monkstown County Cork]]
 
-[James Robison (televangelist).md](James-Robison-(televangelist).md)
+[James Robison (televangelist).md](wiki/James-Robison-(televangelist).md)
 
-[Universal Abit.md](Universal-Abit.md)
+[Universal Abit.md](./wiki/Universal-Abit.md)
 
 [West Didsbury tram stop.md](West-Didsbury-tram-stop.md)
 
