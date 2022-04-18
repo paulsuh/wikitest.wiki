@@ -4,7 +4,7 @@ Welcome to the wikitest wiki!
 
 # Table of Contents
 
-[Test Page With an & Sign](./wiki/Test-Page-With-an-&-Sign.md)
+[Test Page With an & Sign](wiki/Test-Page-With-an-&-Sign)
 
 [[Monkstown County Cork|Monkstown County Cork]]
 
