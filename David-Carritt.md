@@ -1,1 +1,3 @@
+Tags: Tag_Three Tag_Two
+
 Hugh David Graham Carritt (15 April 1927 – 3 August 1982) was a British art historian, dealer and critic, who was described by The New York Times as being "responsible for more sensational discoveries in the field of Old Master painting since World War II than any other man".[1]
