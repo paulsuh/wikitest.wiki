@@ -2,7 +2,7 @@ Welcome to the wikitest wiki!
 
 # Table of Contents
 
-[[Monkstown County Cork.md|Monkstown-County-Cork.md]]
+[[Monkstown County Cork|Monkstown County Cork]]
 
 [James Robison (televangelist).md](James-Robison-(televangelist).md)
 
