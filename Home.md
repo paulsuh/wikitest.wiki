@@ -1,39 +1,56 @@
 Welcome to the wikitest wiki!
 
-<!--startTOC-->
+Barrau was born in Carcassonne. He was a student of Alexandre Falguière and 
+started at the Salon in 1874. He received awards in 1879, 1880, 1889, and 
+became a Chevalier of the Legion of Honor in 1892. He died in Paris.
+
+<!--start TOC-->
 
 # Table of Contents
 
-[[Monkstown County Cork|Monkstown County Cork]]
+[Hizey Covered Bridge](wiki/Hizey-Covered-Bridge)
 
-[[James Robison (televangelist)|James Robison (televangelist)]]
+[Hoko River Archeological Site](wiki/Hoko-River-Archeological-Site)
 
-[[Universal Abit|Universal Abit]]
+[James Robison (televangelist)](wiki/James-Robison-(televangelist))
 
-[[West Didsbury tram stop|West Didsbury tram stop]]
+[Monkstown County Cork](wiki/Monkstown-County-Cork)
 
-[[Hizey Covered Bridge|Hizey Covered Bridge]]
+[Universal Abit](wiki/Universal-Abit)
 
-[[Hoko River Archeological Site|Hoko River Archeological Site]]
+[West Didsbury tram stop](wiki/West-Didsbury-tram-stop)
 
 ## Tag One
 
-[[Aardwolf|Aardwolf]]
+[13th Infantry Division Re](wiki/13th-Infantry-Division-Re)
 
-[[13th Infantry Division Re|13th Infantry Division Re]]
+[Aardwolf](wiki/Aardwolf)
 
 ## Tag Three
 
-[[David Carritt|David Carritt]]
+[David Carritt](wiki/David-Carritt)
 
 ### Subtag Four
 
-[[Bayesian inference in motor learning|Bayesian inference in motor learning]]
+[Bayesian inference in motor learning](wiki/Bayesian-inference-in-motor-learning)
 
 ## Tag Two
 
-[[David Carritt|David Carritt]]
+[28th Goya Awards](wiki/28th-Goya-Awards)
 
-[[28th Goya Awards|28th Goya Awards]]
+[David Carritt](wiki/David-Carritt)
 
-<!--endTOC-->
+<!--end TOC-->
+
+Drilling is a cutting process that uses a drill bit to cut a hole of circular cross-section in solid materials. The
+drill bit is usually a rotary cutting tool, often multi-point. The bit is pressed against the work-piece and rotated at
+rates from hundreds to thousands of revolutions per minute. This forces the cutting edge against the work-piece, cutting
+off chips (swarf) from the hole as it is drilled.
+
+In rock drilling, the hole is usually not made through a circular cutting motion, though the bit is usually rotated.
+Instead, the hole is usually made by hammering a drill bit into the hole with quickly repeated short movements. The
+hammering action can be performed from outside the hole (top-hammer drill) or within the hole (down-the-hole drill, DTH)
+. Drills used for horizontal drilling are called drifter drills.
+
+In rare cases, specially-shaped bits are used to cut holes of non-circular cross-section; a square cross-section is
+possible.[1]
