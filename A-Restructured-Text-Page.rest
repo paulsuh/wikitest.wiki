@@ -1,0 +1,11 @@
+The wall gun or wall piece was a type of smoothbore firearm used in the 16th through 18th centuries by defending forces to break the advance of enemy troops. Essentially, it was a scaled-up version of the army's standard infantry musket, operating under the same principles, but with a bore of up to one-inch (25.4 mm) calibre. These weapons filled a gap in firepower between the musket and the lightest artillery pieces, such as the swivel gun. This sort of weapon may also be found described as a rampart gun, hackbut or amusette a name originally given to early medieval hand cannon.[1]
+
+..
+    Comment start
+
+Wall pieces were so named because they were designed to be used along the walls of fortifications.[2] They were equipped with a yoke at the point of balance, which tapered into a pivot, which could be inserted into several sockets along the walls, which would absorb the recoil of the piece and also provide a stable gun platform. (In this respect they were much like a scaled-down version of the swivel gun.) Many were fitted with a barrel hook to absorb shock. Some of these weapons had multiple barrels which enabled volleys to be fired much faster than a normal single-shot wall gun. Wall pieces could also be mounted on very light carriages for service in the field, usually in support of the larger guns. They were also used on small naval vessels.[3]
+
+..
+    Comment end
+
+A wall gun's barrel could be over 4.5 feet (140 cm) in length with a bore of at least 1 inch (2.5 cm). This made them more accurate than the standard flintlock or matchlock musket. George Washington acquired several wall guns during the American War of Independence; tests showed that they were capable of hitting a sheet of common writing paper at 600 yards (550 m) - but since this is comparable performance to a modern full-bore target rifle these results may be queried. Wall guns were part of the standard equipment of some artillery pieces at that time.[4]
