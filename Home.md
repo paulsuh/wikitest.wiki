@@ -8,6 +8,8 @@ became a Chevalier of the Legion of Honor in 1892. He died in Paris.
 
 # Table of Contents
 
+[A Restructured Text Page](wiki/A-Restructured-Text-Page)
+
 [Hizey Covered Bridge](wiki/Hizey-Covered-Bridge)
 
 [Hoko River Archeological Site](wiki/Hoko-River-Archeological-Site)
