@@ -1,3 +1,44 @@
+<!--start Page Index-->
+
+# Page Index
+
+[A Restructured Text Page](wiki/A-Restructured-Text-Page)
+
+[Hizey Covered Bridge](wiki/Hizey-Covered-Bridge)
+
+[Hoko River Archeological Site](wiki/Hoko-River-Archeological-Site)
+
+[James Robison (televangelist)](wiki/James-Robison-(televangelist))
+
+[Monkstown County Cork](wiki/Monkstown-County-Cork)
+
+[Test Page With an & Sign](wiki/Test-Page-With-an-&-Sign)
+
+[Universal Abit](wiki/Universal-Abit)
+
+[West Didsbury tram stop](wiki/West-Didsbury-tram-stop)
+
+## Tag One
+
+[13th Infantry Division Re](wiki/13th-Infantry-Division-Re)
+
+[Aardwolf](wiki/Aardwolf)
+
+## Tag Three
+
+[David Carritt](wiki/David-Carritt)
+
+### Subtag Four
+
+[Bayesian inference in motor learning](wiki/Bayesian-inference-in-motor-learning)
+
+## Tag Two
+
+[28th Goya Awards](wiki/28th-Goya-Awards)
+
+[David Carritt](wiki/David-Carritt)
+
+<!--end Page Index-->
 Welcome to the wikitest wiki!
 
 Barrau was born in Carcassonne. He was a student of Alexandre Falguière and 
